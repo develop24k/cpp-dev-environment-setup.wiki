@@ -1,5 +1,3 @@
-### How to Setup C++ Dev Environment on Windows 10
-
 ##### High Level Steps
 1) Download and Install **Eclipse IDE for C/C++ Developers**
 2) Download and Install **MinGW** GNU Compiler Collection (GCC)
